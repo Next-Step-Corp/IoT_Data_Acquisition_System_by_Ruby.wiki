@@ -1,1 +1,1 @@
-[Next Step LLC](https://next-step.asia/)
+[Next Step LLC](https://next-step.asia/)　[Qiita](https://qiita.com/kaz19610303)　[Promotional Video](https://youtu.be/l9dV_dAA0f0)
